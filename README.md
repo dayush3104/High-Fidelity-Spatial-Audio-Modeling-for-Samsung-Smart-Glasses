@@ -5,10 +5,6 @@
 **Indian Institute of Technology Kanpur**  
 **Department of Electrical Engineering**  
 
-**Team Members:**  
-- Ayush Dixit (220262)  
-- Ashwani Kumar Singh (220244)  
-
 **Supervisor:** Prof. Rajesh M. Hegde  
 
 ---
@@ -66,5 +62,3 @@ The result is a **50+ hour labeled dataset** of multi-channel, noisy, reverberan
   - Noise – sampled from FSDnoisy18k  
 
 ---
-
-## 📂 Project Structure
